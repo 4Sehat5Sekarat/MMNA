@@ -1,6 +1,6 @@
 # MMNA - MPD Media Notification Android
 
-MMNA is an Android application that receives media metadata over TCP socket and displays it as Android media notification, including album art and it is fast!.
+MMNA is an Android application that receives media metadata over TCP socket from mpd and displays it as Android media notification, with album art and it is fast!.
 
 <img src="screenshots/1.png" width="32%" /><img src="screenshots/2.png" width="32%" />
 
